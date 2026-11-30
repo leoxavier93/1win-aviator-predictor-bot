@@ -4,10 +4,10 @@
 
 **High-Accuracy Real-Time Multiplier Predictions & Provably Fair Pattern Detection**
 
-[![Live Web App](https://img.shields.io/badge/⚡_Live_Web_App-Open_Radar-00d2ff?style=for-the-badge)](https://aviatorguide.xyz/app.html)
+[![Live Web App](https://img.shields.io/badge/⚡_Live_Web_App-Open_Radar-00d2ff?style=for-the-badge)](https://aviatorguide-radar.pages.dev/app.html)
 [![VIP Channel](https://img.shields.io/badge/📢_VIP_Channel-@aviatorsignalsglobal-blueviolet?style=for-the-badge&logo=telegram)](https://t.me/aviatorsignalsglobal)
 [![Telegram Bot](https://img.shields.io/badge/🤖_Telegram_Bot-@predictor__predict__bot-blue?style=for-the-badge&logo=telegram)](https://t.me/predictor_predict_bot)
-[![1WIN Bonus](https://img.shields.io/badge/🎁_Claim_Bonus-500%25_Deposit_Match-green?style=for-the-badge)](https://w-one379.com/v3/aviator-fire?p=ao8i)
+[![1WIN Bonus](https://img.shields.io/badge/🎁_Claim_Bonus-500%25_Deposit_Match-green?style=for-the-badge)](https://lkhe.pro/442373d0?p=y5oi&promo=AVIATOR500&sub1=github_readme)
 
 ---
 
@@ -23,8 +23,8 @@
 ### 🌐 Instant Access Links
 - **Public VIP Signals Channel**: [https://t.me/aviatorsignalsglobal](https://t.me/aviatorsignalsglobal)
 - **Official Telegram Predictor Bot**: [@predictor_predict_bot](https://t.me/predictor_predict_bot)
-- **Live Flight Radar Mini-App**: [https://aviatorguide.xyz/app.html](https://aviatorguide.xyz/app.html)
-- **Official 1win Platform (500% Welcome Bonus)**: [Claim 500% Bonus on 1win](https://w-one379.com/v3/aviator-fire?p=ao8i)
+- **Live Flight Radar Mini-App**: [https://aviatorguide-radar.pages.dev/app.html](https://aviatorguide-radar.pages.dev/app.html)
+- **Official 1win Platform (500% Welcome Bonus)**: [Claim 500% Bonus on 1win](https://lkhe.pro/442373d0?p=y5oi&promo=AVIATOR500&sub1=github_readme)
 
 ---
 
@@ -40,7 +40,7 @@ The **1WIN Aviator AI Predictor Radar** is an analytical pattern-monitoring tool
 
 ## ⚡ Key Features
 
-- **🎯 98.4% Pattern Detection**: Real-time server-seed variance tracking.
+- **🎯 Live Pattern Detection (Code `AVIATOR500`)**: Real-time server-seed variance tracking & fast Google / Telegram registration.
 - **📱 Zero Installation Required**: Works directly via modern web browsers and Telegram WebApp (no shady `.apk` or `.exe` downloads needed).
 - **🛡️ Conservative Cashout Targets**: Dual-target recommendations (Safety exit at 1.65x - 2.10x | Moonshot run at 4.50x - 12.00x).
 - **🌍 Global Payment Compatibility**:
@@ -61,11 +61,11 @@ Open the official bot on Telegram:
 
 ### Step 2: Launch the Live Radar Mini-App
 Access the real-time visual trajectory radar:
-👉 [**aviatorguide.xyz/app.html**](https://aviatorguide.xyz/app.html)
+👉 [**aviatorguide-radar.pages.dev/app.html**](https://aviatorguide-radar.pages.dev/app.html)
 
 ### Step 3: Register Your Player Account with 500% Bonus
 To ensure signal synchronization with 1win's Provably Fair server seed:
-👉 [**Register on 1win & Claim 500% Deposit Bonus**](https://w-one379.com/v3/aviator-fire?p=ao8i)
+👉 [**Register on 1win & Claim 500% Deposit Bonus**](https://lkhe.pro/442373d0?p=y5oi&promo=AVIATOR500&sub1=github_readme)
 
 ---
 
@@ -97,4 +97,4 @@ To ensure signal synchronization with 1win's Provably Fair server seed:
 ## 📞 Support & Community
 
 - Telegram Channel: [@predictor_predict_bot](https://t.me/predictor_predict_bot)
-- Web Platform: [https://aviatorguide.xyz](https://aviatorguide.xyz)
+- Web Platform: [https://aviatorguide-radar.pages.dev](https://aviatorguide-radar.pages.dev)

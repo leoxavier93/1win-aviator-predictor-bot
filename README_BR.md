@@ -4,18 +4,18 @@
 
 **Sinais de Inteligência Artificial para Aviator 1win — Depósito Instantâneo via PIX com 500% de Bônus**
 
-[![Abrir Radar Web](https://img.shields.io/badge/⚡_Radar_Ao_Vivo-Acessar_Agora-00d2ff?style=for-the-badge)](https://aviatorguide.xyz/app.html)
+[![Abrir Radar Web](https://img.shields.io/badge/⚡_Radar_Ao_Vivo-Acessar_Agora-00d2ff?style=for-the-badge)](https://aviatorguide-radar.pages.dev/app.html)
 [![Canal VIP Telegram](https://img.shields.io/badge/📢_Canal_VIP-@aviatorsignalsglobal-blueviolet?style=for-the-badge&logo=telegram)](https://t.me/aviatorsignalsglobal)
 [![Robô no Telegram](https://img.shields.io/badge/🤖_Bot_de_Sinais-@predictor__predict__bot-blue?style=for-the-badge&logo=telegram)](https://t.me/predictor_predict_bot)
-[![1WIN Bônus 500%](https://img.shields.io/badge/🎁_Resgatar_Bônus-500%25_no_PIX-green?style=for-the-badge)](https://w-one379.com/v3/aviator-fire?p=ao8i&sub1=br_seo_github)
+[![1WIN Bônus 500%](https://img.shields.io/badge/🎁_Resgatar_Bônus-500%25_no_PIX-green?style=for-the-badge)](https://lkhe.pro/442373d0?p=y5oi&promo=AVIATOR500&sub1=br_seo_github)
 
 ---
 
 ### 🚀 Links Oficiais de Acesso Imediato
-* **⚡ Radar Visual Web (Sem Instalar Nada)**: [https://aviatorguide.xyz/app.html](https://aviatorguide.xyz/app.html)
+* **⚡ Radar Visual Web (Sem Instalar Nada)**: [https://aviatorguide-radar.pages.dev/app.html](https://aviatorguide-radar.pages.dev/app.html)
 * **🤖 Robô Oficial de Sinais Telegram**: [@predictor_predict_bot](https://t.me/predictor_predict_bot)
 * **📢 Canal VIP de Transmissão Ao Vivo**: [@aviatorsignalsglobal](https://t.me/aviatorsignalsglobal)
-* **🎁 Cadastro Oficial 1win Brasil (Bônus de 500%)**: [Criar Conta 1win via PIX](https://w-one379.com/v3/aviator-fire?p=ao8i&sub1=br_seo_github)
+* **🎁 Cadastro Oficial 1win Brasil (Bônus de 500%)**: [Criar Conta 1win via PIX](https://lkhe.pro/442373d0?p=y5oi&promo=AVIATOR500&sub1=br_seo_github)
 
 ---
 
@@ -54,9 +54,9 @@ Diferente de falsos aplicativos APK vendidos na internet que pedem login e senha
 ## 📲 Passo a Passo para Ativar o Radar
 
 1. **Passo 1**: Cadastre-se na 1win com bônus de 500%:  
-   👉 [**Cadastrar na 1win Brasil com 500% de Bônus**](https://w-one379.com/v3/aviator-fire?p=ao8i&sub1=br_seo_github)
+   👉 [**Cadastrar na 1win Brasil com 500% de Bônus**](https://lkhe.pro/442373d0?p=y5oi&promo=AVIATOR500&sub1=br_seo_github)
 2. **Passo 2**: Faça um depósito a partir de R$ 20 via PIX para ativar a conta no servidor.
-3. **Passo 3**: Acesse o radar em tempo real em [aviatorguide.xyz/app.html](https://aviatorguide.xyz/app.html) e receba os alertas no [@predictor_predict_bot](https://t.me/predictor_predict_bot).
+3. **Passo 3**: Acesse o radar em tempo real em [aviatorguide-radar.pages.dev/app.html](https://aviatorguide-radar.pages.dev/app.html) e receba os alertas no [@predictor_predict_bot](https://t.me/predictor_predict_bot).
 
 ---
 

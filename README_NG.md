@@ -4,18 +4,18 @@
 
 **Real-Time Flight Trajectory Multiplier Radar — Instant OPay, PalmPay & MoMo 500% Welcome Bonus**
 
-[![Open Live Radar](https://img.shields.io/badge/⚡_Live_Web_Radar-Open_Now-00d2ff?style=for-the-badge)](https://aviatorguide.xyz/app.html)
+[![Open Live Radar](https://img.shields.io/badge/⚡_Live_Web_Radar-Open_Now-00d2ff?style=for-the-badge)](https://aviatorguide-radar.pages.dev/app.html)
 [![VIP Telegram Room](https://img.shields.io/badge/📢_VIP_Telegram-@aviatorsignalsglobal-blueviolet?style=for-the-badge&logo=telegram)](https://t.me/aviatorsignalsglobal)
 [![Signal Bot](https://img.shields.io/badge/🤖_Predictor_Bot-@predictor__predict__bot-blue?style=for-the-badge&logo=telegram)](https://t.me/predictor_predict_bot)
-[![1WIN 500% Bonus](https://img.shields.io/badge/🎁_Claim_500%25_Bonus-1win_Africa-green?style=for-the-badge)](https://w-one379.com/v3/aviator-fire?p=ao8i&sub1=ng_seo_github)
+[![1WIN 500% Bonus](https://img.shields.io/badge/🎁_Claim_500%25_Bonus-1win_Africa-green?style=for-the-badge)](https://lkhe.pro/442373d0?p=y5oi&promo=AVIATOR500&sub1=ng_seo_github)
 
 ---
 
 ### 🚀 Direct Fast Access Links
-* **⚡ Live Web Radar (No Download Required)**: [https://aviatorguide.xyz/app.html](https://aviatorguide.xyz/app.html)
+* **⚡ Live Web Radar (No Download Required)**: [https://aviatorguide-radar.pages.dev/app.html](https://aviatorguide-radar.pages.dev/app.html)
 * **🤖 Official Signal Bot**: [@predictor_predict_bot](https://t.me/predictor_predict_bot)
 * **📢 VIP Live Telegram Room**: [@aviatorsignalsglobal](https://t.me/aviatorsignalsglobal)
-* **🎁 1win Africa Registration (500% Welcome Bonus)**: [Register with OPay / PalmPay / MoMo](https://w-one379.com/v3/aviator-fire?p=ao8i&sub1=ng_seo_github)
+* **🎁 1win Africa Registration (500% Welcome Bonus)**: [Register with OPay / PalmPay / MoMo](https://lkhe.pro/442373d0?p=y5oi&promo=AVIATOR500&sub1=ng_seo_github)
 
 ---
 
@@ -43,9 +43,9 @@ Our algorithm identifies cluster patterns before takeoff, sending alerts for saf
 ## 📲 How to Start in 3 Minutes
 
 1. **Step 1**: Create your 1win player account:  
-   👉 [**Click Here to Register on 1win with 500% Bonus**](https://w-one379.com/v3/aviator-fire?p=ao8i&sub1=ng_seo_github)
+   👉 [**Click Here to Register on 1win with 500% Bonus**](https://lkhe.pro/442373d0?p=y5oi&promo=AVIATOR500&sub1=ng_seo_github)
 2. **Step 2**: Deposit a minimum of ₦1,000 or 20 GHS to activate your account seed.
-3. **Step 3**: Launch the live radar at [aviatorguide.xyz/app.html](https://aviatorguide.xyz/app.html) or join [@aviatorsignalsglobal](https://t.me/aviatorsignalsglobal).
+3. **Step 3**: Launch the live radar at [aviatorguide-radar.pages.dev/app.html](https://aviatorguide-radar.pages.dev/app.html) or join [@aviatorsignalsglobal](https://t.me/aviatorsignalsglobal).
 
 ---
 

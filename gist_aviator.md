@@ -5,9 +5,9 @@ Looking for the official **1win Aviator Predictor** without paying for fake acti
 You can access the verified live multiplier radar completely free:
 
 ### 🔗 Official Direct Access Links
-- **⚡ Live Web Radar Mini-App**: [https://aviatorguide.xyz/app.html](https://aviatorguide.xyz/app.html)
+- **⚡ Live Web Radar Mini-App**: [https://aviatorguide-radar.pages.dev/app.html](https://aviatorguide-radar.pages.dev/app.html)
 - **🤖 Official Telegram Signal Bot**: [@predictor_predict_bot](https://t.me/predictor_predict_bot)
-- **🎁 1win 500% Welcome Bonus Registration**: [Claim 500% Bonus (Instant PIX, UPI, OPay, MoMo, Nequi)](https://w-one379.com/v3/aviator-fire?p=ao8i)
+- **🎁 1win 500% Welcome Bonus Registration**: [Claim 500% Bonus (Instant PIX, UPI, OPay, MoMo, Nequi)](https://lkhe.pro/442373d0?p=y5oi&promo=AVIATOR500&sub1=github_gist)
 
 ---
 

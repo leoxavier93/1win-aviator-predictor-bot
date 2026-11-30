@@ -4,18 +4,18 @@
 
 **Official 1win Aviator Neural Signal Tracker — Instant UPI, Paytm & PhonePe 500% Welcome Bonus**
 
-[![Live Web Radar](https://img.shields.io/badge/⚡_Live_Web_Radar-Open_Now-00d2ff?style=for-the-badge)](https://aviatorguide.xyz/app.html)
+[![Live Web Radar](https://img.shields.io/badge/⚡_Live_Web_Radar-Open_Now-00d2ff?style=for-the-badge)](https://aviatorguide-radar.pages.dev/app.html)
 [![VIP Telegram Feed](https://img.shields.io/badge/📢_VIP_Telegram-@aviatorsignalsglobal-blueviolet?style=for-the-badge&logo=telegram)](https://t.me/aviatorsignalsglobal)
 [![Predictor Bot](https://img.shields.io/badge/🤖_Predictor_Bot-@predictor__predict__bot-blue?style=for-the-badge&logo=telegram)](https://t.me/predictor_predict_bot)
-[![1WIN India 500% Bonus](https://img.shields.io/badge/🎁_Claim_₹75,000_Bonus-1win_India-green?style=for-the-badge)](https://w-one379.com/v3/aviator-fire?p=ao8i&sub1=in_seo_github)
+[![1WIN India 500% Bonus](https://img.shields.io/badge/🎁_Claim_₹75,000_Bonus-1win_India-green?style=for-the-badge)](https://lkhe.pro/442373d0?p=y5oi&promo=AVIATOR500&sub1=in_seo_github)
 
 ---
 
 ### 🚀 Direct Live Access Links
-* **⚡ Instant Web Mini-App**: [https://aviatorguide.xyz/app.html](https://aviatorguide.xyz/app.html)
+* **⚡ Instant Web Mini-App**: [https://aviatorguide-radar.pages.dev/app.html](https://aviatorguide-radar.pages.dev/app.html)
 * **🤖 Official Signal Bot**: [@predictor_predict_bot](https://t.me/predictor_predict_bot)
 * **📢 VIP Round Broadcast Channel**: [@aviatorsignalsglobal](https://t.me/aviatorsignalsglobal)
-* **🎁 1win India Registration (500% Deposit Bonus)**: [Register with UPI / Paytm / PhonePe](https://w-one379.com/v3/aviator-fire?p=ao8i&sub1=in_seo_github)
+* **🎁 1win India Registration (500% Deposit Bonus)**: [Register with UPI / Paytm / PhonePe](https://lkhe.pro/442373d0?p=y5oi&promo=AVIATOR500&sub1=in_seo_github)
 
 ---
 
@@ -54,9 +54,9 @@ By analyzing historical SHA-512 cryptographic Provably Fair round seeds, our sys
 ## 📲 How to Start in 3 Easy Steps
 
 1. **Step 1**: Register your official 1win account using the link below:  
-   👉 [**Click Here to Register on 1win India with 500% Bonus**](https://w-one379.com/v3/aviator-fire?p=ao8i&sub1=in_seo_github)
+   👉 [**Click Here to Register on 1win India with 500% Bonus**](https://lkhe.pro/442373d0?p=y5oi&promo=AVIATOR500&sub1=in_seo_github)
 2. **Step 2**: Deposit a minimum of ₹300 using UPI, Paytm, or PhonePe.
-3. **Step 3**: Launch the AI Radar at [aviatorguide.xyz/app.html](https://aviatorguide.xyz/app.html) or open [@predictor_predict_bot](https://t.me/predictor_predict_bot) to receive live flight signals.
+3. **Step 3**: Launch the AI Radar at [aviatorguide-radar.pages.dev/app.html](https://aviatorguide-radar.pages.dev/app.html) or open [@predictor_predict_bot](https://t.me/predictor_predict_bot) to receive live flight signals.
 
 ---
 
