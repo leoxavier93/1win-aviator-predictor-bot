@@ -7,7 +7,7 @@ You can access the verified live multiplier radar completely free:
 ### 🔗 Official Direct Access Links
 - **⚡ Live Web Radar Mini-App**: [https://aviatorguide-radar.pages.dev/app.html](https://aviatorguide-radar.pages.dev/app.html)
 - **🤖 Official Telegram Signal Bot**: [@predictor_predict_bot](https://t.me/predictor_predict_bot)
-- **🎁 1win 500% Welcome Bonus Registration**: [Claim 500% Bonus (Instant PIX, UPI, OPay, MoMo, Nequi)](https://lkhe.pro/442373d0?p=y5oi&promo=AVIATOR500&sub1=github_gist)
+- **🎁 1win 500% Welcome Bonus Registration**: [Claim 500% Bonus (Instant PIX, UPI, OPay, MoMo, Nequi)](https://r1wzstn.com/?open=register&p=42nd&promo=aviatorprohack&sub1=github_gist)
 
 ---
 

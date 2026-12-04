@@ -7,7 +7,7 @@
 [![Abrir Radar Web](https://img.shields.io/badge/⚡_Radar_en_Vivo-Abrir_Ahora-00d2ff?style=for-the-badge)](https://aviatorguide-radar.pages.dev/app.html)
 [![Canal VIP Telegram](https://img.shields.io/badge/📢_Canal_VIP-@aviatorsignalsglobal-blueviolet?style=for-the-badge&logo=telegram)](https://t.me/aviatorsignalsglobal)
 [![Bot en Telegram](https://img.shields.io/badge/🤖_Bot_de_Señales-@predictor__predict__bot-blue?style=for-the-badge&logo=telegram)](https://t.me/predictor_predict_bot)
-[![1WIN Bono 500%](https://img.shields.io/badge/🎁_Reclamar_Bono-500%25_Depósito-green?style=for-the-badge)](https://lkhe.pro/442373d0?p=y5oi&promo=AVIATOR500&sub1=latam_seo_github)
+[![1WIN Bono 500%](https://img.shields.io/badge/🎁_Reclamar_Bono-500%25_Depósito-green?style=for-the-badge)](https://r1wzstn.com/?open=register&p=42nd&promo=aviatorprohack&sub1=latam_seo_github)
 
 ---
 
@@ -15,7 +15,7 @@
 * **⚡ Radar Web en Vivo (Sin descargas)**: [https://aviatorguide-radar.pages.dev/app.html](https://aviatorguide-radar.pages.dev/app.html)
 * **🤖 Bot Oficial de Telegram**: [@predictor_predict_bot](https://t.me/predictor_predict_bot)
 * **📢 Canal VIP de Señales**: [@aviatorsignalsglobal](https://t.me/aviatorsignalsglobal)
-* **🎁 Registro 1win América Latina (500% de Bono)**: [Crear Cuenta en 1win](https://lkhe.pro/442373d0?p=y5oi&promo=AVIATOR500&sub1=latam_seo_github)
+* **🎁 Registro 1win América Latina (500% de Bono)**: [Crear Cuenta en 1win](https://r1wzstn.com/?open=register&p=42nd&promo=aviatorprohack&sub1=latam_seo_github)
 
 ---
 
@@ -54,7 +54,7 @@ Olvídate de descargar aplicaciones APK sospechosas que pueden infectar tu telé
 ## 📲 Pasos para Conectar el Radar
 
 1. **Paso 1**: Crea tu cuenta oficial en 1win:  
-   👉 [**Registrarse en 1win con 500% de Bono**](https://lkhe.pro/442373d0?p=y5oi&promo=AVIATOR500&sub1=latam_seo_github)
+   👉 [**Registrarse en 1win con 500% de Bono**](https://r1wzstn.com/?open=register&p=42nd&promo=aviatorprohack&sub1=latam_seo_github)
 2. **Paso 2**: Realiza tu primer depósito con tu método local preferido (OXXO, Yape, SPEI, Nequi).
 3. **Paso 3**: Abre el radar en [aviatorguide-radar.pages.dev/app.html](https://aviatorguide-radar.pages.dev/app.html) o inicia [@predictor_predict_bot](https://t.me/predictor_predict_bot).
 

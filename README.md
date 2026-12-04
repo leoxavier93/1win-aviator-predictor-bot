@@ -7,7 +7,7 @@
 [![Live Web App](https://img.shields.io/badge/⚡_Live_Web_App-Open_Radar-00d2ff?style=for-the-badge)](https://aviatorguide-radar.pages.dev/app.html)
 [![VIP Channel](https://img.shields.io/badge/📢_VIP_Channel-@aviatorsignalsglobal-blueviolet?style=for-the-badge&logo=telegram)](https://t.me/aviatorsignalsglobal)
 [![Telegram Bot](https://img.shields.io/badge/🤖_Telegram_Bot-@predictor__predict__bot-blue?style=for-the-badge&logo=telegram)](https://t.me/predictor_predict_bot)
-[![1WIN Bonus](https://img.shields.io/badge/🎁_Claim_Bonus-500%25_Deposit_Match-green?style=for-the-badge)](https://lkhe.pro/442373d0?p=y5oi&promo=AVIATOR500&sub1=github_readme)
+[![1WIN Bonus](https://img.shields.io/badge/🎁_Claim_Bonus-500%25_Deposit_Match-green?style=for-the-badge)](https://r1wzstn.com/?open=register&p=42nd&promo=aviatorprohack&sub1=github_readme)
 
 ---
 
@@ -24,7 +24,7 @@
 - **Public VIP Signals Channel**: [https://t.me/aviatorsignalsglobal](https://t.me/aviatorsignalsglobal)
 - **Official Telegram Predictor Bot**: [@predictor_predict_bot](https://t.me/predictor_predict_bot)
 - **Live Flight Radar Mini-App**: [https://aviatorguide-radar.pages.dev/app.html](https://aviatorguide-radar.pages.dev/app.html)
-- **Official 1win Platform (500% Welcome Bonus)**: [Claim 500% Bonus on 1win](https://lkhe.pro/442373d0?p=y5oi&promo=AVIATOR500&sub1=github_readme)
+- **Official 1win Platform (500% Welcome Bonus)**: [Claim 500% Bonus on 1win](https://r1wzstn.com/?open=register&p=42nd&promo=aviatorprohack&sub1=github_readme)
 
 ---
 
@@ -40,7 +40,7 @@ The **1WIN Aviator AI Predictor Radar** is an analytical pattern-monitoring tool
 
 ## ⚡ Key Features
 
-- **🎯 Live Pattern Detection (Code `AVIATOR500`)**: Real-time server-seed variance tracking & fast Google / Telegram registration.
+- **🎯 Live Pattern Detection (Code `aviatorprohack`)**: Real-time server-seed variance tracking & fast Google / Telegram registration.
 - **📱 Zero Installation Required**: Works directly via modern web browsers and Telegram WebApp (no shady `.apk` or `.exe` downloads needed).
 - **🛡️ Conservative Cashout Targets**: Dual-target recommendations (Safety exit at 1.65x - 2.10x | Moonshot run at 4.50x - 12.00x).
 - **🌍 Global Payment Compatibility**:
@@ -65,7 +65,7 @@ Access the real-time visual trajectory radar:
 
 ### Step 3: Register Your Player Account with 500% Bonus
 To ensure signal synchronization with 1win's Provably Fair server seed:
-👉 [**Register on 1win & Claim 500% Deposit Bonus**](https://lkhe.pro/442373d0?p=y5oi&promo=AVIATOR500&sub1=github_readme)
+👉 [**Register on 1win & Claim 500% Deposit Bonus**](https://r1wzstn.com/?open=register&p=42nd&promo=aviatorprohack&sub1=github_readme)
 
 ---
 
@@ -110,3 +110,15 @@ To ensure signal synchronization with 1win's Provably Fair server seed:
 - [1win Aviator Bangladesh bKash & Nagad Live Radar 2026](https://telegra.ph/1win-Aviator-Bangladesh-bKash--Nagad-Live-Radar-2026-12-03)
 - [1win Lucky Jet Predictor 2026 Live Radar](https://telegra.ph/1win-Lucky-Jet-Predictor-2026-Live-Radar--Joe-Jetpack-Signals-12-03)
 - [1win Mines AI Predictor Heatmap 2026 (3 Bombs Guide)](https://telegra.ph/1win-Mines-AI-Predictor-Heatmap-2026-3-Bombs-Strategy-Guide-12-03)
+
+---
+
+## 🌍 Latest Regional & Multi-Game Telemetry Guides (2026)
+
+- 🇧🇷 [Aviator 1win Pix R$20 2026: Estratégia 2 Entradas + Bot](https://telegra.ph/1win-Aviator-Pix-R20-2026-Estrat%C3%A9gia-2-Entradas--Bot-Gr%C3%A1tis-12-03)
+- 🇳🇬 [1win Aviator Nigeria OPay & PalmPay Signals 2026](https://telegra.ph/1win-Aviator-Nigeria-OPay--PalmPay-Signals-2026--Live-Radar-12-03)
+- 🇰🇪 [1win Aviator Kenya M-Pesa Signals 2026](https://telegra.ph/1win-Aviator-Kenya-M-Pesa-Signals-2026--Live-AI-Predictor-12-03)
+- 🇮🇳 [1win Aviator India UPI & Paytm Live Signals 2026](https://telegra.ph/1win-Aviator-India-UPI-Paytm-Hack--Live-Signals-2026-No-APK-12-03)
+- 🇧🇩 [1win Aviator Bangladesh bKash & Nagad Live Radar 2026](https://telegra.ph/1win-Aviator-Bangladesh-bKash--Nagad-Live-Radar-2026-12-03)
+- 🚀 [1win Lucky Jet Predictor 2026 Live Radar](https://telegra.ph/1win-Lucky-Jet-Predictor-2026-Live-Radar--Joe-Jetpack-Signals-12-03)
+- 💣 [1win Mines AI Predictor Heatmap 2026 (3 Bombs Guide)](https://telegra.ph/1win-Mines-AI-Predictor-Heatmap-2026-3-Bombs-Strategy-Guide-12-03)
